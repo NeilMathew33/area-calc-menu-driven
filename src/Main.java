@@ -17,11 +17,12 @@ void main(String[] args) {
             case 1:
                 System.out.println("Enter Radius");
                 int num1=scanner.nextInt();
-                int num2=3;
+                int num2=314;
                 int num3=num1*num1*num2;
-                int result=num3;
+                int result=num3/100;
                 System.out.println("Area of Circle="+result);
                 break;
+
 
             case 2:
                 System.out.println("Enter Length");
